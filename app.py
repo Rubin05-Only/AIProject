@@ -10,7 +10,7 @@ st.set_page_config(
 )
 
 # ================= CONFIG =================
-GEMINI_API_KEY = "AIzaSyCF42BCWvxlXHeeBOJ5YyaFzbNu-7gepEI"
+GEMINI_API_KEY = "AIzaSyD1yBRlAND_bwPe5RPz3EGSXAX9921qPuw"
 
 TEXT_URL = (
     "https://generativelanguage.googleapis.com/v1/models/"
